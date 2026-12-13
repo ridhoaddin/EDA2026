@@ -34,7 +34,17 @@ Nama Anggota:
 ├── AI_usage_log.md           # catatan penggunaan AI generatif
 ├── data/
 │   ├── raw/                  # data asli, TIDAK PERNAH diubah
+│   │   ├── P02/              # raw pertemuan 2
+│   │   ├── P03/              # raw pertemuan 3
+│   │   ├── P04/              # raw pertemuan 4
+│   │   ├── P05/              # raw pertemuan 5
+│   │   └── P10/              # raw pertemuan 10
 │   └── processed/            # hasil pembersihan
+│       ├── P02/              # processed pertemuan 2
+│       ├── P03/              # processed pertemuan 3
+│       ├── P04/              # processed pertemuan 4
+│       ├── P05/              # processed pertemuan 5
+│       └── P10/              # processed pertemuan 10
 ├── notebooks/
 │   ├── M1/                   # 1
 │   ├── M2/                   # 2
