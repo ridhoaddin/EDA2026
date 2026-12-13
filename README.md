@@ -1,6 +1,6 @@
 # Ngoding Jago
 
-**Nama Tim**
+**Nama Anggota Kelompok**
 
 | NIM | Nama |
 |-------|-----------------|
@@ -8,6 +8,7 @@
 | **0110225119** | Ridho Addin |
 | **0110225** | Muhammad Rayhan Maulana |
 | **0110225** | Adbdul Aziz Alfariji |
+
 
 **Dokumentasi Dataset: Sales Transaction v.4a.csv**
 
