@@ -1,9 +1,10 @@
 # Ngoding Jago
-Nama Anggota:
-1. Ugroseno Dwi Prakastyo
-2. Riddho Addin
-3. Muhammad Rayhan Maulana
-4. Adbdul Aziz Alfariji
+| NO | NAMA | NIM |
+|-------|-----------------|
+| 1 | Ugroseno Dwi Prakastyo | |
+| 2 | Riddho Addin | 0110225119 |
+| 3 | Muhammad Rayhan Maulana | |
+| 4 | Adbdul Aziz Alfariji | |
 
 
 **Dokumentasi Dataset: Sales Transaction v.4a.csv**
