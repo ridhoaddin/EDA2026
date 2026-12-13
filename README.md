@@ -6,6 +6,19 @@
 | 3 | Muhammad Rayhan Maulana | |
 | 4 | Adbdul Aziz Alfariji | |
 
+| Topik | Yang Dipelajari |
+|-------|-----------------|
+| **Statistik & Probabilitas** | Dasar statistik deskriptif, distribusi data, dan probabilitas sebagai fondasi ML |
+| **Regresi Linear** | Memprediksi nilai kontinu, evaluasi model (MSE, RMSE, R²) |
+| **Regresi Logistik** | Klasifikasi biner, probabilitas kelas, confusion matrix |
+| **Decision Tree** | Model klasifikasi berbasis aturan pohon keputusan |
+| **Random Forest** | Ensemble dari banyak decision tree untuk hasil yang lebih stabil |
+| **Support Vector Machine (SVM)** | Klasifikasi dengan hyperplane dan kernel |
+| **Naive Bayes** | Klasifikasi probabilistik berdasarkan teorema Bayes |
+| **K-Nearest Neighbors (KNN)** | Klasifikasi berdasarkan kedekatan data (jarak) |
+| **K-Means** | Clustering data tanpa label (unsupervised learning) |
+| **Artificial Neural Network (ANN)** | Jaringan saraf tiruan: layer, bobot, fungsi aktivasi, dan proses pelatihan (backpropagation) |
+
 
 **Dokumentasi Dataset: Sales Transaction v.4a.csv**
 
