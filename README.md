@@ -58,6 +58,8 @@ Nama Anggota:
 │   ├── 04_multivariate.ipynb # hubungan antarvariabel (M3)
 │   └── 05_advanced.ipynb     # regresi, clustering, PCA (M5)
 ├── knime/                    # workflow .knwf (M4)
+│   ├── kelompok              # workflow .knwf kelompok
+│   └── mandiri               # workflow .knwf mendiri
 └── reports/
     ├── figures/              # grafik yang dipakai di laporan
     └── ...                   # laporan dan slide
