@@ -36,9 +36,15 @@ Nama Anggota:
 │   ├── raw/                  # data asli, TIDAK PERNAH diubah
 │   └── processed/            # hasil pembersihan
 ├── notebooks/
-│   ├── 01_quality.ipynb      # diagnosis kualitas data (M2)
-│   ├── 02_cleaning.ipynb     # pembersihan dan validasi (M2)
-│   ├── 03_univariate.ipynb   # distribusi, sebaran, outlier (M3)
+│   ├── M1/                   # 1
+│   ├── M2/                   # 2
+│   ├── M3/                   # 3
+│   ├── M4/                   # 4
+│   ├── P02/                  # Notebook pertemuan 2
+│   ├── P03/                  # Notebook pertemuan 3
+│   ├── P04/                  # Notebook pertemuan 4
+│   ├── P05/                  # Notebook pertemuan 5
+│   ├── P10/                  # Notebook pertemuan 10
 │   ├── 04_multivariate.ipynb # hubungan antarvariabel (M3)
 │   └── 05_advanced.ipynb     # regresi, clustering, PCA (M5)
 ├── knime/                    # workflow .knwf (M4)
