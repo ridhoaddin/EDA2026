@@ -50,10 +50,10 @@
 │       ├── P05/              # processed pertemuan 5
 │       └── P10/              # processed pertemuan 10
 ├── notebooks/
-│   ├── M1/                   # 1
-│   ├── M2/                   # 2
-│   ├── M3/                   # 3
-│   ├── M4/                   # 4
+│   ├── M1/                   # Notebook 1
+│   ├── M2/                   # Notebook 2
+│   ├── M3/                   # Notebook 3
+│   ├── M4/                   # Notebook 4
 │   ├── P02/                  # Notebook pertemuan 2
 │   ├── P03/                  # Notebook pertemuan 3
 │   ├── P04/                  # Notebook pertemuan 4
