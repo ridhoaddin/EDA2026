@@ -51,10 +51,10 @@
 │       ├── P05/              # processed pertemuan 5
 │       └── P10/              # processed pertemuan 10
 ├── notebooks/
-│   ├── M1/                   # Notebook 1
-│   ├── M2/                   # Notebook 2
-│   ├── M3/                   # Notebook 3
-│   ├── M4/                   # Notebook 4
+│   ├── M1/                   # Notebook Pertemuan 2
+│   ├── M2/                   # Notebook Pertemuan 5
+│   ├── M3/                   # Notebook Pertemuan...
+│   ├── M4/                   # Notebook Pertemuan...
 │   ├── P02/                  # Notebook pertemuan 2
 │   ├── P03/                  # Notebook pertemuan 3
 │   ├── P04/                  # Notebook pertemuan 4
@@ -67,8 +67,8 @@
 │   └── mandiri               # workflow .knwf mendiri
 └── reports/
     ├── figures/              # grafik yang dipakai di laporan
-    ├── M1/                   # Laporan 1
-    ├── M2/                   # Laporan 2
-    ├── M3/                   # Laporan 3
-    ├── M4/                   # Laporan 4
+    ├── M1/                   # Laporan 1 Pertemuan 2
+    ├── M2/                   # Laporan 2 Pertemuan 5
+    ├── M3/                   # Laporan 3 Pertemuan...
+    ├── M4/                   # Laporan 4 Pertemuan...
     └── ...                   # laporan dan slide
