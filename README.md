@@ -9,6 +9,39 @@
 | **0110225071** | Muhammad Rayhan Maulana |
 | **0110225133** | Adbdul Aziz Alfariji |
 
+# Analisis Data Transaksi Penjualan (Sales Transaction v.4a)
+ 
+Proyek analisis data eksploratif (EDA) untuk memahami performa penjualan sebuah toko online berdasarkan dataset **Sales Transaction v.4a**.
+ 
+## Tujuan
+ 
+Mengubah data transaksi mentah menjadi insight yang bisa dipakai untuk keputusan bisnis: kapan penjualan naik atau turun, produk mana yang paling menyumbang pendapatan, negara mana yang paling potensial, dan seberapa besar dampak pembatalan transaksi terhadap pendapatan.
+ 
+## Pertanyaan Analisis
+ 
+**Pertanyaan payung:**
+ 
+> Bagaimana pola penjualan, produk teratas, kinerja per negara, dan pembatalan pada data transaksi Sales Transaction v.4a?
+ 
+**Pertanyaan turunan:**
+ 
+1. **Pola penjualan**
+   - Bagaimana tren pendapatan dan jumlah transaksi per bulan?
+   - Apakah ada pola musiman, misalnya lonjakan di akhir tahun?
+   - Pada hari dan jam berapa transaksi paling ramai?
+2. **Produk teratas**
+   - Produk apa yang paling banyak terjual (berdasarkan kuantitas)?
+   - Produk apa yang menyumbang pendapatan terbesar?
+   - Apakah pendapatan terkonsentrasi pada sedikit produk saja (prinsip Pareto 80/20)?
+3. **Kinerja per negara**
+   - Negara mana yang menyumbang pendapatan dan transaksi terbanyak?
+   - Bagaimana rata-rata nilai transaksi per negara?
+   - Seberapa besar dominasi pasar utama dibanding negara lain?
+4. **Pembatalan**
+   - Berapa persen transaksi yang dibatalkan, dan berapa nilai pendapatan yang hilang?
+   - Produk dan negara mana yang paling sering mengalami pembatalan?
+   - Apakah pembatalan punya pola waktu tertentu?
+
 
 **Dokumentasi Dataset: Sales Transaction v.4a.csv**
 
@@ -27,6 +60,27 @@
 5. **Kalimat sitasi:**
    Ramos, G. (2022). E-commerce Business Transaction: Sales Transaction v.4a.csv [Data set]. Kaggle. https://www.kaggle.com/datasets/gabrielramos87/an-online-shop-business
 
+## Cara Menjalankan
+ 
+**Prasyarat:** Python 3.9 atau lebih baru.
+ 
+```bash
+# 1. Clone repositori
+git clone <url-repositori>
+cd <nama-folder>
+ 
+# 2. (Opsional) Buat virtual environment
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+ 
+# 3. Install dependensi
+pip install -r requirements.txt
+ 
+# 4. Taruh dataset di data/raw/
+ 
+# 5. Jalankan notebook
+jupyter notebook notebooks/analisis_penjualan.ipynb
+```
 
 ## Struktur Repo
 
