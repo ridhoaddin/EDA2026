@@ -66,8 +66,8 @@ Mengubah data transaksi mentah menjadi insight yang bisa dipakai untuk keputusan
  
 ```bash
 # 1. Clone repositori
-git clone <url-repositori>
-cd <nama-folder>
+git clone https://github.com/ridhoaddin/EDA2026.git
+cd EDA2026
  
 # 2. (Opsional) Buat virtual environment
 python -m venv venv
