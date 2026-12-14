@@ -38,6 +38,7 @@
 ├── AI_usage_log.md           # catatan penggunaan AI generatif
 ├── data/
 │   ├── raw/                  # data asli, TIDAK PERNAH diubah
+│   │   ├── kelompok/         # berisi data kelompok
 │   │   ├── P02/              # raw pertemuan 2
 │   │   ├── P03/              # raw pertemuan 3
 │   │   ├── P04/              # raw pertemuan 4
