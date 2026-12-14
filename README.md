@@ -67,4 +67,8 @@
 │   └── mandiri               # workflow .knwf mendiri
 └── reports/
     ├── figures/              # grafik yang dipakai di laporan
+    ├── M1/                   # Laporan 1
+    ├── M2/                   # Laporan 2
+    ├── M3/                   # Laporan 3
+    ├── M4/                   # Laporan 4
     └── ...                   # laporan dan slide
