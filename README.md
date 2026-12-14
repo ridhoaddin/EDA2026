@@ -6,7 +6,7 @@
 |-------|-----------------|
 | **0110225102** | Ugroseno Dwi Prakastyo |
 | **0110225119** | Ridho Addin |
-| **0110225** | Muhammad Rayhan Maulana |
+| **0110225071** | Muhammad Rayhan Maulana |
 | **0110225** | Adbdul Aziz Alfariji |
 
 
