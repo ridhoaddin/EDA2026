@@ -128,9 +128,9 @@ jupyter notebook notebooks/analisis_penjualan.ipynb
 │   ├── kelompok              # workflow .knwf kelompok
 │   └── mandiri               # workflow .knwf mendiri
 └── reports/
-    ├── figures/              # grafik yang dipakai di laporan
+    ├── Final Project/        # laporan dan slide final project
     ├── M1/                   # Laporan 1 Pertemuan 2
     ├── M2/                   # Laporan 2 Pertemuan 5
     ├── M3/                   # Laporan 3 Pertemuan...
     ├── M4/                   # Laporan 4 Pertemuan...
-    └── Final Project/        # laporan dan slide final project
+    └── figures/              # grafik yang dipakai di laporan
