@@ -93,12 +93,20 @@ jupyter notebook notebooks/analisis_penjualan.ipynb
 ├── data/
 │   ├── raw/                  # data asli, TIDAK PERNAH diubah
 │   │   ├── kelompok/         # berisi data kelompok
+│   │   ├── M1/               # raw pertemuan 2
+│   │   ├── M2/               # raw pertemuan 5
+│   │   ├── M3/               # raw pertemuan....
+│   │   ├── M4/               # raw pertemuan....
 │   │   ├── P02/              # raw pertemuan 2
 │   │   ├── P03/              # raw pertemuan 3
 │   │   ├── P04/              # raw pertemuan 4
 │   │   ├── P05/              # raw pertemuan 5
 │   │   └── P10/              # raw pertemuan 10
 │   └── processed/            # hasil pembersihan
+│       ├── M1/               # processed pertemuan 2
+│       ├── M2/               # processed pertemuan 5
+│       ├── M3/               # processed pertemuan....
+│       ├── M4/               # processed pertemuan....
 │       ├── P02/              # processed pertemuan 2
 │       ├── P03/              # processed pertemuan 3
 │       ├── P04/              # processed pertemuan 4
@@ -125,4 +133,4 @@ jupyter notebook notebooks/analisis_penjualan.ipynb
     ├── M2/                   # Laporan 2 Pertemuan 5
     ├── M3/                   # Laporan 3 Pertemuan...
     ├── M4/                   # Laporan 4 Pertemuan...
-    └── ...                   # laporan dan slide
+    └── Final Project/        # laporan dan slide final project
