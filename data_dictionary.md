@@ -1,6 +1,6 @@
 # Kamus Data
 
-Kamus data proyek **Analisis Data Transaksi Penjualan (`Sales Transaction v.4a`)** disusun mengikuti struktur template `TEMPLATE_Kamus_Data.csv`.
+Kamus data proyek **Analisis Data Transaksi Penjualan (`Sales Transaction v.4a`)**.
 
 ## Informasi Umum
 
